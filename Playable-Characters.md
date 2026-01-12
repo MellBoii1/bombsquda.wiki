@@ -31,7 +31,7 @@ Originates from Pizza Tower. Go look at [his wiki page](https://pizzatower.wiki/
 ![Homer's Player Icon](https://github.com/user-attachments/assets/974cd8b3-78ef-4cc0-91c8-911003fe97c3)
 ![Homer's Earthbound Icon](https://github.com/user-attachments/assets/cf2202e7-6d2b-4ced-a4ba-03ebc74d8b63)
 ## Homer Simpson
-"hola! tu turutu turutu turutu" He originates from [https://en.wikipedia.org/wiki/The_Simpsons](The Simpsons) series.<br><br><br><br>
+"hola! tu turutu turutu turutu" He originates from ([https://en.wikipedia.org/wiki/The_Simpsons](The Simpsons)) series.<br><br><br><br>
 
 ![Kris's Player Icon](https://github.com/user-attachments/assets/f85129e5-85ac-48be-a4b3-6c9d32f9f4a5)
 ![Kris's Earthbound Icon](https://github.com/user-attachments/assets/e8a4a142-702a-4e83-9581-10ad7dacfd66)
