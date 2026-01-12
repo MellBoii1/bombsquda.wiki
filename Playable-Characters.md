@@ -31,7 +31,7 @@ Originates from Pizza Tower. Go look at [his wiki page](https://pizzatower.wiki/
 ![Homer's Player Icon](https://github.com/user-attachments/assets/974cd8b3-78ef-4cc0-91c8-911003fe97c3)
 ![Homer's Earthbound Icon](https://github.com/user-attachments/assets/cf2202e7-6d2b-4ced-a4ba-03ebc74d8b63)
 ## Homer Simpson
-hola! tu turutu turutu turutu<br><br><br><br>
+"hola! tu turutu turutu turutu" He originates from [https://en.wikipedia.org/wiki/The_Simpsons](The Simpsons) series.<br><br><br><br>
 
 ![Kris's Player Icon](https://github.com/user-attachments/assets/f85129e5-85ac-48be-a4b3-6c9d32f9f4a5)
 ![Kris's Earthbound Icon](https://github.com/user-attachments/assets/e8a4a142-702a-4e83-9581-10ad7dacfd66)
@@ -51,7 +51,7 @@ Also originates from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
 ![RK's Player Icon](https://github.com/user-attachments/assets/f6e62288-2c13-46e6-b746-b16deb1e00da)
 ![RK's Earthbound Icon](https://github.com/user-attachments/assets/199d4e6f-b932-4787-8157-03356b271e4a)
 ## **THE ROARING KNIGHT**
-Aurafarming lover. Also originates from [DELTARUNE](https://deltarune.com/), if you didn't already know.<br><br><br><br>
+Aura-farming lover. Also originates from [DELTARUNE](https://deltarune.com/), if you didn't already know.<br><br><br><br>
 
 ![Noob's Player Icon](https://github.com/user-attachments/assets/0bf1a5c4-fb44-4c0f-962a-7fa5e988a3c1)
 ![Noob's Earthbound Icon](https://github.com/user-attachments/assets/e2ca4f06-fc1e-46f7-817b-e5fbbb223f47)
