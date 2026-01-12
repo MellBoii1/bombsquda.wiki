@@ -7,4 +7,7 @@ The formula for multiplying is punch power * angular momentum * 110 * amount of 
 # Super Form
 'Randomly, Chaos Emeralds will spawn around the map and disappear after a while. If you manage to catch all of them, you can unlock your SUPER form by pressing pickup after jumping! This not only gives you some health and a shield, but it allows you to do some moves.'<br>
 
-Chaos Emeralds are props that randomly drop around the map (Time of 1.0 secs for checking and 35% chance of appearing when checking on Free-For-All and Teams, and time of 0.9 secs and chance of 50% on Co-operative) that can be touched by characters, which adds to your list of emeralds.
+![Player sparking, with '*12*' above them](https://cdn.discordapp.com/attachments/1335003108102639626/1460365050677170300/image.png?ex=6966a670&is=696554f0&hm=d9b8c20f443727f5622cd24afe60a315b828d4aac56c15f461b37b260abe345b&)
+
+Chaos Emeralds are props that randomly drop around the map (Time of 1.0 secs for checking and 35% chance of appearing when checking on Free-For-All and Teams, and time of 0.9 secs and chance of 50% on Co-operative) that can be touched by characters, which adds to your list of emeralds that appear above you. As per told, pressing grab while mid-air makes you flash yellow, gives you boxing gloves, gives you a shield (no decay), gives you 250% maximum HP (and heals ditto), and lets you do parries.
+
