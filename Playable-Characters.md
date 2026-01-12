@@ -1,24 +1,24 @@
 As you might have seen in BombSquad, you can control some little goobers. Bombsquda edits and adds some more goobers for you to play around with:<br>
 
 # Default Characters<br><br>
-![OrangeCap's Player Icon](https://github.com/user-attachments/assets/8e67b778-3079-4836-bd5f-9919c37dc0e0)
+![OrangeCap's Player Icon](https://github.com/user-attachments/assets/50e1824c-7d6f-4592-a8da-dd2522988f93)
 ![OrangeCap's Earthbound Icon](https://github.com/user-attachments/assets/45c9fc6c-fe1e-4904-9f09-a653f223cb40)<br>
 ## OrangeCap
 A pale-skinned person wearing a purple jacket and an Orange Cap, he also has white eyes with no pupils.<br>
 (Character OC from [Buddie](https://www.youtube.com/@buddiew/))<br><br><br><br>
 
-![Mell's Player Icon](https://github.com/user-attachments/assets/ecc71de6-e134-4f33-bb33-092a1d60b711)
+![Mell's Player Icon](https://github.com/user-attachments/assets/21eb80cf-b98a-4a45-b159-3cab7b6244e1)
 ![Mell's Earthbound Icon](https://github.com/user-attachments/assets/056e3873-c40e-42ad-b634-f0db4e1cf69c)
 ## Mell
 [MellBoii](https://github.com/MellBoii1)'s depiction of Mel, the guy from BombSquad<br>
 He rocks a chef hat and black overalls, ready to bomb some squdas.<br><br><br><br>
 
-![GummyBoiYT's Player Icon](https://github.com/user-attachments/assets/13e7b66c-5609-41b6-8646-7cc07aceff1e)
+![GummyBoiYT's Player Icon](https://github.com/user-attachments/assets/8ecf0e96-b69c-4496-85a0-c52a348859db)
 ![GummyBoiYT's Earthbound Icon](https://github.com/user-attachments/assets/2a7e4e22-74db-419c-a9cb-530df8a2d386)
 ## GummyBoiYT's Snake Shadow
 [GummyBoiYT](https://gamejolt.com/@GummyBoiYT)'s depiction of Snake Shadow, having a more cartoony feel. Still very angry though<br><br><br><br>
 
-![Spazling's Player Icon](https://github.com/user-attachments/assets/d766983f-c13a-4864-bc5d-426f0379d50b)
+![Spazling's Player Icon](https://github.com/user-attachments/assets/8298cbf7-84ac-45a5-a147-489dc669fca9)
 ![Spazling's Earthbound Icon](https://github.com/user-attachments/assets/c8fc63fd-d4a3-4829-bc20-1889c09ad5bb)
 ## Spazling
 [MellBoii](https://github.com/MellBoii1)'s depiction of Spaz, biiiig eyeszz<br><br><br><br>
