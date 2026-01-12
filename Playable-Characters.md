@@ -8,28 +8,29 @@ A pale-skinned person wearing a purple jacket and an Orange Cap, he also has whi
 (Character OC from [Buddie](https://www.youtube.com/@buddiew/))<br><br><br><br>
 
 ![Mell's Player Icon](https://github.com/user-attachments/assets/21eb80cf-b98a-4a45-b159-3cab7b6244e1)
-![Mell's Earthbound Icon](https://github.com/user-attachments/assets/056e3873-c40e-42ad-b634-f0db4e1cf69c)
+![Mell's Earthbound Icon](https://github.com/user-attachments/assets/a164b308-b596-4d31-ada2-a45d52356302)
 ## Mell
 [MellBoii](https://github.com/MellBoii1)'s depiction of Mel, the guy from BombSquad<br>
 He rocks a chef hat and black overalls, ready to bomb some squdas.<br><br><br><br>
 
+
 ![GummyBoiYT's Player Icon](https://github.com/user-attachments/assets/8ecf0e96-b69c-4496-85a0-c52a348859db)
-![GummyBoiYT's Earthbound Icon](https://github.com/user-attachments/assets/2a7e4e22-74db-419c-a9cb-530df8a2d386)
+![GummyBoiYT's Earthbound Icon](https://github.com/user-attachments/assets/22af17aa-52ea-403f-b1e5-2c15f4d9d0af)
 ## GummyBoiYT's Snake Shadow
 [GummyBoiYT](https://gamejolt.com/@GummyBoiYT)'s depiction of Snake Shadow, having a more cartoony feel. Still very angry though<br><br><br><br>
 
 ![Spazling's Player Icon](https://github.com/user-attachments/assets/8298cbf7-84ac-45a5-a147-489dc669fca9)
-![Spazling's Earthbound Icon](https://github.com/user-attachments/assets/c8fc63fd-d4a3-4829-bc20-1889c09ad5bb)
+![Spazling's Earthbound Icon](https://github.com/user-attachments/assets/f8b1d2b9-315e-4226-974d-d91af69baacd)
 ## Spazling
 [MellBoii](https://github.com/MellBoii1)'s depiction of Spaz, biiiig eyeszz<br><br><br><br>
 
-![The Noise's Earthbound Icon](https://github.com/user-attachments/assets/37bdabd3-d002-4871-a8d0-cf84f99c499e)
-![The Noise's Player Icon](https://github.com/user-attachments/assets/b0606c02-0672-4dd2-8595-8cd8a0ef2b82)
+![The Noise's Player Icon](https://github.com/user-attachments/assets/37bdabd3-d002-4871-a8d0-cf84f99c499e)
+![The Noise's Earthbound Icon](https://github.com/user-attachments/assets/50895ee6-54e1-42aa-bcf9-665a8bb0a715)
 ## The Noise
 Originates from Pizza Tower. Go look at [his wiki page](https://pizzatower.wiki/The_Noise) or something.<br><br><br><br>
 
 ![Homer's Player Icon](https://github.com/user-attachments/assets/9b295cc2-c6b8-4b60-b0db-32c33a0e981b)
-![Homer's Earthbound Icon](https://github.com/user-attachments/assets/cf2202e7-6d2b-4ced-a4ba-03ebc74d8b63)
+![Homer's Earthbound Icon](https://github.com/user-attachments/assets/b6475a2d-c7c5-4c07-bb01-10d43ba582b8)
 ## Homer Simpson
 "hola! tu turutu turutu turutu" He originates from [The Simpsons](https://en.wikipedia.org/wiki/The_Simpsons) series.<br><br><br><br>
 
@@ -54,20 +55,19 @@ Also originates from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
 Aura-farming lover. Also originates from [DELTARUNE](https://deltarune.com/), if you didn't already know.<br><br><br><br>
 
 ![Noob's Player Icon](https://github.com/user-attachments/assets/9adbb5f8-219c-4601-93cb-70c04accbb33)
-![Noob's Earthbound Icon](https://github.com/user-attachments/assets/e2ca4f06-fc1e-46f7-817b-e5fbbb223f47)
+![Noob's Earthbound Icon](https://github.com/user-attachments/assets/c14f2d42-4d1a-4f28-a6d3-d02d5980e5dc)
 ## Noob
 Originates from [ROBLOX](https://roblox.com) (NOT from Forsaken)<br><br><br><br>
 
 ![Bowser's Player Icon](https://github.com/user-attachments/assets/8ff4f98b-0dc3-4ac9-9a33-e236c2285c18)
-![Bowser's Earthbound Icon](https://github.com/user-attachments/assets/65d63404-adbf-497b-a07d-ac318507ebed)
+![Bowser's Earthbound Icon](https://github.com/user-attachments/assets/950654b7-f781-4b1c-b529-9e535423160a)
 ## Bowser
 Originates from [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.)...wait, how do you NOT know about him!?<br><br><br><br>
 
 ![Rayman's Player Icon](https://github.com/user-attachments/assets/f7c1379d-37ad-4c7f-9be6-30f62f62076e)
-![Rayman's Earthbound Icon](https://github.com/user-attachments/assets/5f0be873-ef8f-4eb0-b045-46f3f12ee87e)
+![Rayman's Earthbound Icon](https://github.com/user-attachments/assets/862c6a27-bc23-4e51-8279-bcd9a40d5bda)
 ## Rayman
 Originates from the [Rayman](https://en.wikipedia.org/wiki/Rayman) series.
-
 
 
 # Extras<br>
