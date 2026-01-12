@@ -35,22 +35,22 @@ Originates from Pizza Tower. Go look at [his wiki page](https://pizzatower.wiki/
 "hola! tu turutu turutu turutu" He originates from [The Simpsons](https://en.wikipedia.org/wiki/The_Simpsons) series.<br><br><br><br>
 
 ![Kris's Player Icon](https://github.com/user-attachments/assets/34ddb013-b92b-4871-b913-70161d18206c)
-![Kris's Earthbound Icon](https://github.com/user-attachments/assets/e8a4a142-702a-4e83-9581-10ad7dacfd66)
+![Kris's Earthbound Icon](https://github.com/user-attachments/assets/6f2e66c3-8bfe-4044-aeec-c00750b69209)
 ## Kris
 Your vessel, from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
 
 ![Ralsei's Player Icon](https://github.com/user-attachments/assets/86572d16-ca8d-432b-8028-b90bd5756868)
-![Ralsei's Earthbound Icon](https://github.com/user-attachments/assets/183b3bc8-222e-4dba-b449-fad3b991e9de)
+![Ralsei's Earthbound Icon](https://github.com/user-attachments/assets/c6b1c0da-67c9-4108-ab77-8f64ea804dfd)
 ## Ralsei
 Originates from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
 
 ![Susie's Player Icon](https://github.com/user-attachments/assets/ae2ef41d-8819-4df3-8311-b4105cd05097)
-![Susie's Earthbound Icon](https://github.com/user-attachments/assets/ac37913a-33e0-4317-8c5a-5074b9727f4f)
+![Susie's Earthbound Icon](https://github.com/user-attachments/assets/2ab7c69e-2229-4baf-ab5b-4f2e20f64ceb)
 ## Susie
 Also originates from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
 
 ![RK's Player Icon](https://github.com/user-attachments/assets/ffdf9707-1984-4a73-bd7f-d8c3bec620ad)
-![RK's Earthbound Icon](https://github.com/user-attachments/assets/199d4e6f-b932-4787-8157-03356b271e4a)
+![RK's Earthbound Icon](https://github.com/user-attachments/assets/c48e71de-456a-4d1d-92d4-142c79153a19)
 ## **THE ROARING KNIGHT**
 Aura-farming lover. Also originates from [DELTARUNE](https://deltarune.com/), if you didn't already know.<br><br><br><br>
 
