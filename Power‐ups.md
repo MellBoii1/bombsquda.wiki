@@ -26,4 +26,4 @@ When you pick up this Power-up, some text appears over your head:<br>
 ![Press {Pickup Button} to get a random powerup!](https://cdn.discordapp.com/attachments/1407478177974063224/1460352965582913637/image.png?ex=69669b2f&is=696549af&hm=b018e3d78d3418e65833fb9cc982ace60f914dd18b30bc037bc6e10c87dfe445&)<br>
 If you press the Pick-up button, you... get a random Power-up. Wow. Bet you didn't expect that one!<br>
 ### _"Gambling mode"_
-When you start a round, every player has a random chance to start with a gambling addiction, initially giving them the Item Box Power-up after six seconds, and then every eight seconds.
+When you start a co-operative game with random powerups on, there is a random chance that every player will start with a gambling addiction, initially giving them the Item Box Power-up after six seconds, and then every eight seconds.
