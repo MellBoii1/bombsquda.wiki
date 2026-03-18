@@ -1,14 +1,15 @@
-Power-ups are there to aid you when you need them the most, so here's a list of what Power-ups the modpack adds: <br> <br><br><br>
-![Metal Cap Power-up Box Icon](https://github.com/user-attachments/assets/a67f0798-aee1-4e01-a2d0-60fa3f6de5d4)
+Power-ups are there to aid you when you need them the most, so here's a list of what Power-ups the modpack adds: <br><br>
+![Metal Cap Power-up Box Icon](https://github.com/user-### attachments/assets/a67f0798-aee1-4e01-a2d0-60fa3f6de5d4)
 # Metal Cap <br>
-Makes you take halved damage and makes you immune to Freezing/Ice bombs.
+Makes you take halved damage and makes you immune to effects like ice or a head explosion.
+As a trade-off, it makes you walk and run slower (specifically 50% of the direction your stick is at)
 <br><br><br><br>
 ![SpongeBob Power-up Box Icon](https://github.com/user-attachments/assets/7ef36799-d884-4184-989d-8fac9c30f80c)
 # I'm SpongeBob!
 When you pick up this Power-up, you get **SPONGED**. <br>
 ![OrangeCap GOT SPONGED](https://github.com/user-attachments/assets/f01c2f46-44f2-4b6e-8328-c52ad3812d2b) <br>
 A 15 second timer starts and you can pass the Sponge curse to another player or bot <br>
-When the timer runs out, you float into the air, wither and **_DIE_**
+When the timer runs out, the person with the sponge-curse floats into the air and then explodes, akin to the Firework Explode (hyperlink later)
 <br>
 <br>
 <br>
@@ -31,3 +32,4 @@ _Press [Pick-up button] to get a random powerup!_
 If you press the Pick-up button, you... get a random Power-up. Wow. Bet you didn't expect that one!<br>
 ### _"Gambling mode"_
 When you start a co-operative game with random powerups on, there is a random chance that every player will start with a gambling addiction, initially giving them the Item Box Power-up after six seconds, and then every eight seconds.
+(PS. this mode is broken-ish)
