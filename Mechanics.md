@@ -1,11 +1,12 @@
 What's a fun modpack without mechanics? None, I tell you.<br>
 # Gameplay mechanics
-## 'YEEHAW' Charges
-'Whenever you punch a opponent with enough speed or force, you'll hear 'YEEHAW!' and have a number ontop of you. This indicates you have a multiplier, and it'll keep increasing everytime you punch with enough speed. If you do deal a normal punch, you'll deal the same damage albeit multiplied the amount of charges that you racked up.'<br>
+## Mean Charges
+'Whenever you punch a opponent with enough speed or force, you'll hear a sound and have a number ontop of you. This indicates you have a multiplier, and it'll keep increasing everytime you punch with enough speed. If you do deal a normal punch, you'll deal the same damage albeit multiplied the amount of charges that you racked up. NOTE: If you hold grab while charged, your punch will not count towards the charge increase and instead just release.'<br>
 
 ![Player sparking, with '*12*' above them](https://cdn.discordapp.com/attachments/1335003108102639626/1460365050677170300/image.png?ex=6966a670&is=696554f0&hm=d9b8c20f443727f5622cd24afe60a315b828d4aac56c15f461b37b260abe345b&)
-
-The formula for multiplying is punch power * angular momentum * 110 * amount of charges². Accurately, you get charges if your angular momentum (and punch power) tower up to 210.
+Does what it says on the tin.
+The formula for multiplying the charged punch is punch power * angular momentum * 110 * (amount of charges * 0.5 (which is about 50%)). 
+You gain a charge whenever your normal punch power and angular momentum tower up to 210. This can be stopped by holding the pickup button before punching someone.
 
 ## Super Form
 'Randomly, Chaos Emeralds will spawn around the map and disappear after a while. If you manage to catch all of them, you can unlock your SUPER form by pressing pickup after jumping! This not only gives you some health and a shield, but it allows you to do some moves.'<br>
