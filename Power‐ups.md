@@ -1,5 +1,5 @@
 Power-ups are there to aid you when you need them the most, so here's a list of what Power-ups the modpack adds: <br><br>
-![Metal Cap Power-up Box Icon](https://github.com/user-### attachments/assets/a67f0798-aee1-4e01-a2d0-60fa3f6de5d4)
+![Metal Cap Power-up Box Icon](https://github.com/user-attachments/assets/a67f0798-aee1-4e01-a2d0-60fa3f6de5d4)
 # Metal Cap <br>
 Makes you take halved damage and makes you immune to effects like ice or a head explosion.
 As a trade-off, it makes you walk and run slower (specifically 50% of the direction your stick is at)
