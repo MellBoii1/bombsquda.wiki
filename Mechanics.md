@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/def73c78-a278-4702-b8df-026bdb71df94
 In co-op modes, a meter shows up that shows how stylish your gameplay has been.<br>
 Various things can be taken into account for that determines how much style you'll gain.<br>
 ![The meter](https://github.com/user-attachments/assets/8a26f176-6453-46b8-a45b-6dddc4b1bb74)<br>
-## STYLE POINTS
+### STYLE POINTS
 As per the usual, you can gain style (or style points) by doing various actions that seem stylish.<br>
 These mostly being;<br>
 \+ KILLED (kill a bot)<br>
@@ -36,9 +36,14 @@ These mostly being;<br>
 \+ SHATTERED (whenever a player or bot shatters into pieces)<br>
 \- PLAYER DIED (whenever a player dies)<br>
 Notice that one (or some) of these have a minus sign, which means they deduct points instead of giving them.
-## FRESHNESS
+### FRESHNESS
 Whenever hitting a bot, the game checks whether it's been hit various times with the same hit-type (a punch, a player's bomb exploding, etc) and hit-sub-type (bomb types like ice bombs, land-mines, impact bombs, etc). If they match up with the last, your freshness decreases.<br>
 This happens everytime it determines a bot has been hit with the same types, until the point you have 0 freshness. This multiplies how much score you'll gain from actions, meaning that a freshness above 1 (about FRESH, 1.5x) will gain you a bit more style, and ones below 1 (STALE, 0.5x) will decrease the amount of style you gain.
+## Saying a catchphrase
+Either randomly whenever killing a player, or by jumping after killing a player within a short time period, or whenever bots celebrate after all players die, their character will say a randomly chosen catchphrase/one-liner.<br>
+![Orangecap saying one of his one-liners, 'absolute cinnamon.'](https://github.com/user-attachments/assets/96b29238-5ee3-410b-b954-f8415558c4cc)<br>
+This can sometimes heal the player, notified by a text saying "The audience cheered 'PlayerName' on!"<br>
+This can also be manually triggered by sending a chat message while in a game, in which the character will say whatever the player said.
 
 
 
