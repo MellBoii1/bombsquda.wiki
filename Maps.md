@@ -13,6 +13,9 @@ It is... well, a Nintendo DS. Floating in space. It also has Mario Kart DS on it
 ## Space
 ![Space](https://github.com/user-attachments/assets/f284840a-0256-4cf9-b009-4b5da953214c)<br>
 A map that takes place in space, where Earth can be seen, and where platforms are located where spawns should be.
+### Trivia
+- This map was originally actually meant to be inspired and play more like [Doomsday Zone](https://sonic.fandom.com/wiki/The_Doomsday_Zone), but was eventually scrapped due to likely being too hard to implement.
+- The same earth model in the background was re-used in a now scrapped online menu.
 
 ## Balance Beam
 ![The uncompressed version of the preview texture for the map in playlist view](https://github.com/user-attachments/assets/3ca59230-f5e8-4d54-8e05-ef891eddd9fc)
