@@ -96,9 +96,25 @@ Originates from the [Rayman](https://en.wikipedia.org/wiki/Rayman) series.
 ## Baller
 A character with a special moveset, being COMPLETELY different from a usual Spaz.<br>
 Instead of moving around and doing damage with bombs and punching, this character rolls around and does damage by bashing into enemies at full speed.
-### Special Move: Thok
-Whenever pressing the jump button mid-air, Baller will dash towards the direction it's going (or facing).<br> 
-Chain multiple of these to gain a lot of speed and damage players intensely!
+### Custom Moveset
+Baller, of course, has a custom moveset. Here are some moves he can do.
+### Bomb
+\- Fast Fall -<br>
+Whenever you press bomb in mid-air, a text appears above you saying "HOLD!" and you rapidly descend downwards.<br>
+You can use this when above enemies to bash straight downwards into them, or whenever you get too much air and feel like you're going to hit the out-of-bounds point.<br>
+Whenever you land on the ground after fast-falling, you'll bounce upwards.
+<br>
+<br>
+\- Spin-dash -<br>
+Whenever standing still and pressing bomb, you charge up a spin-dash.<br>
+You can still move during this state as it charges, and when you release the bomb button you'll dash forward with the amount of times the spin-dash was charged.
+### Punch
+\- Thok -<br>
+Pressing punch while mid-air does a Thok, which will make you dash forwards once.<br>
+Used as a simple move to get speed easily, although often can be hard to maneuver.
+### Jump
+Does what it says. <br>
+Makes you jump upwards, although the height is pretty higher than a normal jump.
 <br>
 <br>
 <br>
