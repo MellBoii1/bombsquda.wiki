@@ -1,11 +1,11 @@
 What's a fun modpack without mechanics? None, I tell you.<br>
-# Gameplay mechanics
+# Gameplay Mechanics
 ## Mean Charges
 'Whenever you punch a opponent with enough speed or force, you'll hear a sound and have a number ontop of you. This indicates you have a multiplier, and it'll keep increasing everytime you punch with enough speed. If you do deal a normal punch, you'll deal the same damage albeit multiplied the amount of charges that you racked up. NOTE: If you hold grab while charged, your punch will not count towards the charge increase and instead just release.'<br>
 ![Player sparking, with '*12*' above them](https://github.com/user-attachments/assets/a41ac28c-c0a5-4f35-9d90-05554c86dad2)<br>
 
 Does what it says on the tin.<br>
-The formula for multiplying the charged punch is punch power * angular momentum * 110 * (amount of charges * 0.5 (which is about 50%)).<br> 
+The formula for multiplying the charged punch is punch power * angular momentum * 110 * (number of charges * 0.5).<br> 
 You gain a charge whenever your normal punch power and angular momentum tower up to 210. This can be stopped by holding the pickup button before punching someone.
 
 ## Super Form
