@@ -18,7 +18,7 @@ A similar depiction of Mel from BombSquad in [MellBoii](https://github.com/MellB
 He wears a white chef hat, with green hair and a green stripe on the hat that are recolorable (highlight).<br>
 He wears a white shirt over black overalls, which both the white of the shirt and the hat are recolorable (color).
 ### Passive Debuff: Airstrike of pure Hatred
-Whenever Mell says a catchphrase, there is a random chance that he gets blown up afterwards a few seconds of doing so.<br>
+Whenever Mell [says a catchphrase](https://github.com/MellBoii1/bombsquda/wiki/Mechanics#saying-a-catchphrase), there is a random chance that he gets blown up afterwards a few seconds of doing so.<br>
 This can be avoided by having a shield on you sometimes, or by parrying the explosion.<br>
 If Mell gets exploded and the 'please don't shutdown my pc' option is off, the computer of the host gets shutdown.<br><br><br><br>
 
@@ -52,17 +52,23 @@ Originates from Pizza Tower. Go look at [his wiki page](https://pizzatower.wiki/
 ![Kris's Player Icon](https://github.com/user-attachments/assets/34ddb013-b92b-4871-b913-70161d18206c)
 ![Kris's Earthbound Icon](https://github.com/user-attachments/assets/6f2e66c3-8bfe-4044-aeec-c00750b69209)
 ## Kris
-Your vessel, from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
+Your vessel, from [DELTARUNE](https://deltarune.com/).<br>
+They wear dark clothes below a armor in which the clothes are recolorable (color), based on the color of their hair (it also changes the second color of their scarf.)<br>
+Their scarf is very bright, which is also recolorable (highlight).<br><br><br><br>
 
 ![Ralsei's Player Icon](https://github.com/user-attachments/assets/86572d16-ca8d-432b-8028-b90bd5756868)
 ![Ralsei's Earthbound Icon](https://github.com/user-attachments/assets/c6b1c0da-67c9-4108-ab77-8f64ea804dfd)
 ## Ralsei
-Originates from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
+The fluffy prince from [DELTARUNE](https://deltarune.com/).<br>
+He wears a robe with a heart in the middle, and a seemingly wizard-hat, and some glasses, all recolorable (color).<br>
+His scarf is also recolorable (highlight).<br><br><br><br>
 
 ![Susie's Player Icon](https://github.com/user-attachments/assets/ae2ef41d-8819-4df3-8311-b4105cd05097)
 ![Susie's Earthbound Icon](https://github.com/user-attachments/assets/2ab7c69e-2229-4baf-ab5b-4f2e20f64ceb)
 ## Susie
-Also originates from [DELTARUNE](https://deltarune.com/).<br><br><br><br>
+The pink mean dinosaur girl, which originates from [DELTARUNE](https://deltarune.com/).<br>
+She has a bright skin tone which can be recolored (color).<br>
+Her hair is also recolorable (highlight).<br><br><br><br>
 
 ![RK's Player Icon](https://github.com/user-attachments/assets/ffdf9707-1984-4a73-bd7f-d8c3bec620ad)
 ![RK's Earthbound Icon](https://github.com/user-attachments/assets/c48e71de-456a-4d1d-92d4-142c79153a19)
