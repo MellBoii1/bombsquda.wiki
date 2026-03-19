@@ -16,6 +16,19 @@ You gain a charge whenever your normal punch power and angular momentum tower up
 Chaos Emeralds are props that randomly drop around the map (time of 1.0 seconds for checking and 35% chance of appearing when checking on Free-For-All and Teams, and time of 0.9 seconds and chance of 50% on Cooperative) that can be touched by characters, which adds to their list of emeralds that appear above them. As per told, pressing grab while mid-air makes them flash yellow, gives them boxing gloves, a shield (with no decay), gives you 250% maximum HP (and heals ditto), and lets you do parries.
 
 ![Player after turning super, flashing yellow and having a shield their color (purple)](https://github.com/user-attachments/assets/56a4f303-ee06-4d50-b893-532f854f520c)<br>
+## Parrying
+Upon pressing the grab button (or whatever button you set it to in the player-config) whenever you can parry, you'll attempt a parry.<br>
+If it successfully hits anything that might be damaging, it'll both or either completely negate all damage, and damage the one responsible for the attack.<br>
+A parry can be used just about against ANYTHING. Falling out of bounds, getting shattered by something, even a firework explosion!<br>
+Beware, as parrying doesn't seem that simple. A parry's time-window is about 0.2 seconds, and after that it is in a cooldown of 0.6 seconds. 
+## SMAAASH!!
+Whenever you hit a opponent with your punch, you have a random chance<br>
+to deal a lot more than the damage you would originally do.<br>
+You deal 1.7 times the damage you would have done in the original punch, including any charges you had or momentum.
+## Firework Explode
+On a random chance while dying or during certain events, you'll float upwards into the air like a firework, then explode when you reach enough height.<br>
+Take advantage of this and grab onto whatever or whoever's near, and blow em with you! Make sure to not hold on anyone when this happens to them!<br>
+If you get stuck on a ceiling while this occurs, after a set time you explode manually.<br>
 # Cosmetic mechanics
 
 ## Wiggle Dance
