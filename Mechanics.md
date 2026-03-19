@@ -13,7 +13,7 @@ You gain a charge whenever your normal punch power and angular momentum tower up
 
 ![Player that obtained 7 emeralds, having their list above them](https://github.com/user-attachments/assets/520614e4-d79d-46ae-aad9-90e4c29a154b)
 
-Chaos Emeralds are props that randomly drop around the map (Time of 1.0 secs for checking and 35% chance of appearing when checking on Free-For-All and Teams, and time of 0.9 secs and chance of 50% on Co-operative) that can be touched by characters, which adds to your list of emeralds that appear above you. As per told, pressing grab while mid-air makes you flash yellow, gives you boxing gloves, gives you a shield (no decay), gives you 250% maximum HP (and heals ditto), and lets you do parries.
+Chaos Emeralds are props that randomly drop around the map (time of 1.0 seconds for checking and 35% chance of appearing when checking on Free-For-All and Teams, and time of 0.9 seconds and chance of 50% on Cooperative) that can be touched by characters, which adds to their list of emeralds that appear above them. As per told, pressing grab while mid-air makes them flash yellow, gives them boxing gloves, a shield (with no decay), gives you 250% maximum HP (and heals ditto), and lets you do parries.
 
 ![Player after turning super, flashing yellow and having a shield their color (purple)](https://github.com/user-attachments/assets/56a4f303-ee06-4d50-b893-532f854f520c)<br>
 # Cosmetic mechanics
