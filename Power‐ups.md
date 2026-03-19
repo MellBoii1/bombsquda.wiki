@@ -38,7 +38,7 @@ Reminder that this uses the default powerup distribution, which eventually can l
 (which leads to even MORE rolling. gosh, spaz's constant gambling is getting to him...)
 ## Use case?
 Need a powerup you're not seeing on the field yet? Roll for it! I'm sure you'll get it!
-### _"Gambling mode"_
+## _"Gambling mode"_
 When you start a co-operative game with the 'gambling' option on, there is a random chance that every player will start with a "gambling addiction", initially giving them the Item Box Power-up after six seconds (the time of the cutscene), and then *every* eight seconds.<br>
 (PS. this mode is broken-ish)
 <br><br><br><br>
