@@ -7,9 +7,9 @@ As a trade-off, it makes you walk and run slower (specifically 50% of the direct
 ![SpongeBob Power-up Box Icon](https://github.com/user-attachments/assets/7ef36799-d884-4184-989d-8fac9c30f80c)
 # I'm SpongeBob!
 When you pick up this Power-up, you get **SPONGED**. <br>
-![OrangeCap GOT SPONGED](https://github.com/user-attachments/assets/f01c2f46-44f2-4b6e-8328-c52ad3812d2b) <br>
-A 15 second timer starts and you can pass the Sponge curse to another player or bot <br>
-When the timer runs out, the person with the sponge-curse floats into the air and then explodes, akin to the Firework Explode (hyperlink later)
+![PC531985 GOT SPONGED](https://github.com/user-attachments/assets/032ab532-dbae-432b-8fe1-b9eddbbe4c78) <br>
+A 15 second timer starts and you can pass the Sponge curse to another player or bot. <br>
+When the timer runs out, the person with the sponge-curse floats into the air and then explodes, akin to the Firework Explode.
 <br>
 <br>
 <br>
