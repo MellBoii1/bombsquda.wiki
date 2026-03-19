@@ -11,7 +11,7 @@ A Nintendo DS floating in space, like the map from Mario Kart DS.<br>
 It is... well, a Nintendo DS. Floating in space. It also has Mario Kart DS on it's screen!
 
 ## Space
-![Space](https://github.com/user-attachments/assets/f284840a-0256-4cf9-b009-4b5da953214c)
+![Space](https://github.com/user-attachments/assets/f284840a-0256-4cf9-b009-4b5da953214c)<br>
 A map that takes place in space, where Earth can be seen, and where platforms are located where spawns should be.
 
 ## Balance Beam
