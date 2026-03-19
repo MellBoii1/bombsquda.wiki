@@ -18,11 +18,27 @@ Chaos Emeralds are props that randomly drop around the map (Time of 1.0 secs for
 ![Player after turning super, flashing yellow and having a shield their color (purple)](https://github.com/user-attachments/assets/56a4f303-ee06-4d50-b893-532f854f520c)<br>
 # Cosmetic mechanics
 
-## homero dance
-When you quickly tap left and right repeatedly, you start dancing, sparks come flying out, occasional phrases appear, and [homeroLoop.ogg](https://github.com/MellBoii1/bombsquda/raw/refs/heads/main/ba_data/audio/homeroLoop.ogg) starts playing.
-<br>This is a reference to the hit video [Homero si canta](https://www.youtube.com/watch?v=LOeL7WHFuiA), at 0:45.
+## Wiggle Dance
+When you quickly tap left and right repeatedly, you start dancing, sparks come flying out, occasional phrases appear, and [homeroLoop.ogg](https://github.com/MellBoii1/bombsquda/raw/refs/heads/main/ba_data/audio/homeroLoop.ogg) starts playing.<br>
+This is a reference to the hit video [Homero si canta](https://www.youtube.com/watch?v=LOeL7WHFuiA) and also BombSquad Explodinary Rebombed, which also has said feature.
 
 https://github.com/user-attachments/assets/def73c78-a278-4702-b8df-026bdb71df94
+
+## ULTRAKILL Style Meter
+In co-op modes, a meter shows up that shows how stylish your gameplay has been.<br>
+Various things can be taken into account for that determines how much style you'll gain.<br>
+![The meter](https://github.com/user-attachments/assets/8a26f176-6453-46b8-a45b-6dddc4b1bb74)<br>
+## STYLE POINTS
+As per the usual, you can gain style (or style points) by doing various actions that seem stylish.<br>
+These mostly being;<br>
+\+ KILLED (kill a bot)<br>
+\+ PLAYER SCORED (player scores points by killing bot or other action)<br>
+\+ SHATTERED (whenever a player or bot shatters into pieces)<br>
+\- PLAYER DIED (whenever a player dies)<br>
+Notice that one (or some) of these have a minus sign, which means they deduct points instead of giving them.
+## FRESHNESS
+Whenever hitting a bot, the game checks whether it's been hit various times with the same hit-type (a punch, a player's bomb exploding, etc) and hit-sub-type (bomb types like ice bombs, land-mines, impact bombs, etc). If they match up with the last, your freshness decreases.<br>
+This happens everytime it determines a bot has been hit with the same types, until the point you have 0 freshness. This multiplies how much score you'll gain from actions, meaning that a freshness above 1 (about FRESH, 1.5x) will gain you a bit more style, and ones below 1 (STALE, 0.5x) will decrease the amount of style you gain.
 
 
 
