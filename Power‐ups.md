@@ -50,3 +50,31 @@ Otherwise, the player will continuously keep healing 30 / 3% of their HP every h
 The powerup also doesn't have a limit to how much HP it can heal, so your HP can go overboard from your max HP.
 ### Use case?
 This passively heals FOREVER until your HP reaches the threshold, so by getting continuously hit you can always passively heal, depending on whether you can keep a stable HP.
+<br><br><br><br>
+![Kookoo Curse Box Icon](https://github.com/user-attachments/assets/ada2c8e6-844f-48f1-9d8a-5f8edb492b7e)
+# Kookoo
+_Can you really call this a powerup anymore?_<br>
+A powerup that doesn't normally appear in boxes, rather by randomly gaining it in the [Item Box](https://github.com/MellBoii1/bombsquda/wiki/Power%E2%80%90ups#item-box), by activating the 'randomly get a kookoo sometimes' setting, or by entering in a code.<br>
+Once you grab it via the Item Box, you get a message;<br>
+![Message](https://github.com/user-attachments/assets/fc906cbd-b3d9-4500-9517-5647a7954730)<br>
+_You feel your attention_<br>
+_sharpening too much... Kookoo haunts you._<br>
+_Let go of any items and_<br>
+_stand still when it shows up._<br>
+_(in very shaky text)_<br>
+As it states, the gimmick is to let go of anything you're holding and stand still to survive. If the player fails to do this, they get killed.<br>
+When not surviving:
+
+https://github.com/user-attachments/assets/de69c1ea-293f-4e38-b021-3d4710dabb24
+
+When surviving:
+
+https://github.com/user-attachments/assets/16cd65e0-6125-4922-a0f3-8beb46c5d64b
+
+A shield will protect you against getting killed, but it will _ALWAYS_ be broken by Kookoo, no matter if you were standing or not.<br>
+Whenever this happens, you get pushed and stunned, and your shield dies. Afterwards, Kookoo begins ticking again, but twice the speed.
+
+https://github.com/user-attachments/assets/cbe08436-09ba-4303-9f47-cd9cb95d60e3
+
+
+
