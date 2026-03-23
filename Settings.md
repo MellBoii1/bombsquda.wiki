@@ -1,5 +1,6 @@
 BombSquda has a variety of doo-dads and whatsits you can enable and disable, so here's a list of them:
 <br>
+# Toggles
 ## 'make my game inaudible'
 Doesn't actually make your game inaudible, rather makes it SEEM inaudible by playing sounds every once in a while, which can often get chaotic due to the amount of sounds there is. Not recommended.
 <br>
@@ -53,3 +54,29 @@ Enables whether the pause menu has different music, or whether it uses the music
 ## 'no online functionality'
 Disables all of BombSquda's online functionality, like whether it'll ping the server or uploading personal bests to the leaderboard.
 <br>
+## 'random chance for foxy jumpscare'
+Roll every once in a while, and if it succeeds, you get jumpscared. That's it.
+<br>
+## 'randomly get entities sometimes'
+Every player has a timer which rolls whether they'll get a random entity, like [Kookoo](https://github.com/MellBoii1/bombsquda/wiki/Power%E2%80%90ups#kookoo). More will get added as soon as they get made.
+## 'bots have names'
+Enables whether bot should have names above them. Useful if you can't tell who is a bot and who isn't.
+# Sub-menus
+## powerup settings
+A menu where you can toggle all powerups. Disabling all of them makes powerup boxes no longer spawn.<br>
+Note that, if enabling curse only, health powerups will still spawn.
+<br>
+## rename characters
+A menu where you can rename the characters you originally named in the intro sequence.<br>
+Note that changing this costs 800 Spaz Tickets.
+### What are Spaz Tickets?
+Spaz Tickets and Tokens are BombSquda's custom currency, used to buy things like characters. They will also be usable with SpazBot (the discord bot) and will be able to be transferred. Even tho they sound like their vanilla counterparts (tickets and tokens) and are basically what inspired them, they are NOT interchangeable with vanilla content and will only be used for BombSquda related customizables.
+# Player Settings
+In the lobby, after selecting a profile, you have a menu where you can set your character, play sounds, and ready up.<br>
+This also includes a sub-menu, where you can set your player-specific settings.
+<br>
+## Bomb Skin
+Changes what your bomb will look like and act like.<br>
+(NOT behaviour, just things like the explosion's color and scorch color)
+## Parry Button
+Changes what button you'll use to parry.
