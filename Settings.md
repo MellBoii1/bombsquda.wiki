@@ -13,3 +13,25 @@ Does what it says. Always allows a spaz to parry, even when not super.
 <br>
 ## 'pls dont shutdown my pc'
 When Mell gets ['airstriked'](https://github.com/MellBoii1/bombsquda/wiki/Playable-Characters#passive-debuff-airstrike-of-pure-hatred), normally your pc shutsdown if he dies. This setting disables that feature, as otherwise it would probably be not very convenient.
+<br>
+## 'disable 'Buh-bye!' on quit'
+Disables both Mario saying "Bye-bye!" when quitting the game outside the main menu, and the special animation that happens when quitting the game inside the main menu.
+<br>
+## 'enable discord rpc'
+Control whether your game activity will be shown on Discord Rich Presence. Rich Presence normally shows what score and rank you're at in co-op, what map you're at and mode in any mode, and current window in the main menu.
+<br>
+## 'enable earthbound meter'
+Every player gets a meter at the bottom of the screen that shows current hitpoints and shield hitpoints.<br>
+Whenever the player dies, the meter breaks into pieces and falls off the screen, and whenever [saying a one-liner](https://github.com/MellBoii1/bombsquda/wiki/Mechanics#saying-a-catchphrase), the player's character's earthbound sprite shows up.
+<br>
+## 'no 'im not gonna sugarcoat it''
+Disables the screens you constantly get from either dying from a fall that does small damage, parrying various times, and etc.
+<br>
+## 'disable the metal cap music'
+Disables the music for the metal cap. You'd never have guessed.
+<br>
+## 'custom font (WINDOWS ONLY)'
+Enables the custom font, which was originally the main font but was changed due to being sometimes too unreadable.<br>
+As it says, this is only available on Windows (and likely linux), due to the fact it achieves this by renaming textures in your build.
+## 'speedrun timer in coop levels'
+just a sec
