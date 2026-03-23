@@ -33,5 +33,23 @@ Disables the music for the metal cap. You'd never have guessed.
 ## 'custom font (WINDOWS ONLY)'
 Enables the custom font, which was originally the main font but was changed due to being sometimes too unreadable.<br>
 As it says, this is only available on Windows (and likely linux), due to the fact it achieves this by renaming textures in your build.
+<br>
 ## 'speedrun timer in coop levels'
-just a sec
+Shows a timer in every cooperative level that shows your personal best. Upon beating the level, the game checks whether the new time is better than the personal best, and saves it.<br>
+This also sends your personal best to the [Leaderboard](https://bombsquda.tailc76b25.ts.net/leaderboard), if you have online functionality enabled (and whether the leaderboard is online).
+<br>
+## 'enable blood (not hyperrealistic)'
+Enables spazzes blowing up into blood when exploding via a curse, or getting their head blown. If disabled, replaces the blood particles with confetti (and also the sound for it)
+<br>
+## 'use 'canon' names on coop'
+Enables whether when playing on coop, it'll use the proper characters, colors, and names (based on what you named them in the intro sequence).
+<br>
+## 'show errors onscreen'
+Whether an exception (basically errors in python) occurs, the game will show a error onscreen. Intended to be used whenever debugging, so that a bug can easily be noted without checking the console every once in a while.
+<br>
+## 'music on pause menu'
+Enables whether the pause menu has different music, or whether it uses the music that's already playing.
+<br>
+## 'no online functionality'
+Disables all of BombSquda's online functionality, like whether it'll ping the server or uploading personal bests to the leaderboard.
+<br>
