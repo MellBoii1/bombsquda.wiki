@@ -57,3 +57,17 @@ Gives you 3 shotgun shots which can be stacked, which allows you to shoot out 3-
 # Fireballs
 Gives you 8 fireballs which can be stacked, and allow you to throw fireballs.<br>
 They bounce around, and deal around 10%-35% damage.
+<br><br><br><br>
+
+# Whiplash
+Gives you the ability to throw a hook, and also despawn it, both by pressing grab.<br>
+When the hook hits a player or object, you begin rapidly floating towards the object it's hooked on.
+If a player hits the hook with enough force, the hook explodes.
+<br><br><br><br>
+
+# Sticky Bombs
+Vanilla. The change is that whenever you do a sticky hat (sticking the bomb on your head) the bomb's fuse expands to 5 seconds, and if not thrown off, will cause a large explosion.
+<br><br><br><br>
+
+# Ice Bombs
+Vanilla. The change is that the time you stay frozen for is significantly reduced, but any damage will result in shattering.
