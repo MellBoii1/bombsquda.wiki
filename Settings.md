@@ -58,7 +58,7 @@ Disables all of BombSquda's online functionality, like whether it'll ping the se
 Roll every once in a while, and if it succeeds, you get jumpscared. That's it.
 <br>
 ## 'randomly get entities sometimes'
-Every player has a timer which rolls whether they'll get a random entity, like [Kookoo](https://github.com/MellBoii1/bombsquda/wiki/Power%E2%80%90ups#kookoo). More will get added as soon as they get made.
+Every player has a timer which rolls whether they'll get a random entity, like Kookoo, Sorrow, etc... More will get added as soon as they get made.
 ## 'bots have names'
 Enables whether bot should have names above them. Useful if you can't tell who is a bot and who isn't.
 # Sub-menus
@@ -80,3 +80,5 @@ Changes what your bomb will look like and act like.<br>
 (NOT behaviour, just things like the explosion's color and scorch color)
 ## Parry Button
 Changes what button you'll use to parry.
+## Scream Sound
+Changes whatever scream you'll make whenever you hold grab.
